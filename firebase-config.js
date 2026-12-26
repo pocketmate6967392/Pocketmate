@@ -1,4 +1,5 @@
-const firebaseConfig = {
+
+window.POCKETMATE_FIREBASE_CONFIG = {
   apiKey: "AIzaSyA9fLG79BfvWLGtM3irbdyE9G236c1rT8Q",
   authDomain: "pocketmate-cb86f.firebaseapp.com",
   projectId: "pocketmate-cb86f",
